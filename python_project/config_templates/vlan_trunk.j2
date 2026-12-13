@@ -1,0 +1,11 @@
+! Jinja2 VLAN & 802.1Q Trunk Template
+vlan {{ vlan_id | default(30) }}
+ name {{ vlan_name | default('ENG_LAB') }}
+!
+interface {{ interface_name | default('GigabitEthernet0/1') }}
+ switchport trunk encapsulation dot1q
+ switchport mode trunk
+ switchport trunk allowed vlan {{ allowed_vlans | default('10,20,30,99') }}
+ spanning-tree guard root
+ no shutdown
+end

@@ -1,0 +1,6 @@
+{
+  "name": "NetGuard — Network Configuration & Security Management",
+  "description": "Automated Network Configuration and Security Management System for enterprise device discovery, configuration automation, SHA-256 drift detection, firewall auditing, traffic monitoring, and compliance reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

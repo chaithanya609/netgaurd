@@ -1,0 +1,13 @@
+! Jinja2 CIS Management Plane SSH Hardening Template
+ip domain-name {{ domain_name | default('corp.netguard.local') }}
+ip ssh version 2
+ip ssh time-out 60
+ip ssh authentication-retries 3
+no ip http server
+ip http secure-server
+access-list 99 permit {{ mgmt_subnet | default('10.10.99.0/24') }}
+line vty 0 4
+ access-class 99 in
+ transport input ssh
+ login local
+end

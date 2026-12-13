@@ -1,0 +1,38 @@
+[
+  {
+    "hostname": "core-rtr-01",
+    "ip_address": "10.10.0.1",
+    "mac_address": "00:1B:44:11:3A:B7",
+    "device_type": "Router",
+    "vendor": "Cisco IOS-XE",
+    "os_version": "17.9.4a",
+    "status": "online"
+  },
+  {
+    "hostname": "ngfw-edge-01",
+    "ip_address": "10.10.0.2",
+    "mac_address": "00:1B:44:22:8C:10",
+    "device_type": "Firewall",
+    "vendor": "OPNsense",
+    "os_version": "24.7-CE",
+    "status": "online"
+  },
+  {
+    "hostname": "core-sw-01",
+    "ip_address": "10.10.0.10",
+    "mac_address": "00:1B:44:33:9D:44",
+    "device_type": "Switch",
+    "vendor": "Arista EOS",
+    "os_version": "4.30.2F",
+    "status": "online"
+  },
+  {
+    "hostname": "srv-log-02",
+    "ip_address": "10.10.0.21",
+    "mac_address": "00:1B:44:66:4E:09",
+    "device_type": "Server",
+    "vendor": "Debian Linux",
+    "os_version": "12.6",
+    "status": "offline"
+  }
+]

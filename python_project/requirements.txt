@@ -1,0 +1,14 @@
+Flask==3.0.3
+Flask-SQLAlchemy==3.1.1
+SQLAlchemy==2.0.35
+Werkzeug==3.0.4
+Jinja2==3.1.4
+netmiko==4.4.0
+paramiko==3.5.0
+scapy==2.6.0
+pysnmp==7.1.4
+reportlab==4.2.5
+pytest==8.3.3
+python-dotenv==1.0.1
+pymongo==4.10.1
+# Note: On Windows 10/11, Ansible runs inside WSL2/Ubuntu or via the built-in lightweight Python simulation mode.

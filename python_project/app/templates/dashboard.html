@@ -1,0 +1,45 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row g-4 mb-4">
+  <div class="col-md-4">
+    <div class="card border-0 shadow-sm p-3">
+      <div class="text-muted small">Managed Devices</div>
+      <div class="fs-3 fw-bold">{{ devices|length }}</div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card border-0 shadow-sm p-3">
+      <div class="text-muted small">Active Devices</div>
+      <div class="fs-3 fw-bold text-success">{{ devices|selectattr("status", "equalto", "online")|list|length }}</div>
+    </div>
+  </div>
+  <div class="col-md-4">
+    <div class="card border-0 shadow-sm p-3">
+      <div class="text-muted small">Security Alerts</div>
+      <div class="fs-3 fw-bold text-danger">{{ alerts|length }}</div>
+    </div>
+  </div>
+</div>
+
+<div class="card border-0 shadow-sm p-4 mb-4">
+  <h5 class="mb-3">Device Inventory</h5>
+  <table class="table table-sm align-middle">
+    <thead>
+      <tr>
+        <th>Hostname</th><th>IP Address</th><th>Type</th><th>Vendor</th><th>Status</th>
+      </tr>
+    </thead>
+    <tbody>
+      {% for d in devices %}
+      <tr>
+        <td class="fw-semibold">{{ d.hostname }}</td>
+        <td class="font-monospace">{{ d.ip_address }}</td>
+        <td>{{ d.device_type }}</td>
+        <td>{{ d.vendor }}</td>
+        <td>{{ d.status }}</td>
+      </tr>
+      {% endfor %}
+    </tbody>
+  </table>
+</div>
+{% endblock %}

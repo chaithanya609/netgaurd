@@ -1,0 +1,35 @@
+[
+  {
+    "rule_order": 10,
+    "rule_name": "ALLOW_HTTPS_PUBLIC",
+    "action": "ALLOW",
+    "direction": "INBOUND",
+    "protocol": "TCP",
+    "source_cidr": "0.0.0.0/0",
+    "destination_cidr": "10.10.0.20/32",
+    "destination_port": "443",
+    "enabled": 1
+  },
+  {
+    "rule_order": 20,
+    "rule_name": "LEGACY_TELNET_ADMIN",
+    "action": "ALLOW",
+    "direction": "INBOUND",
+    "protocol": "TCP",
+    "source_cidr": "10.10.99.0/24",
+    "destination_cidr": "10.10.0.1/32",
+    "destination_port": "23",
+    "enabled": 1
+  },
+  {
+    "rule_order": 30,
+    "rule_name": "ALLOW_HTTPS_DUP",
+    "action": "ALLOW",
+    "direction": "INBOUND",
+    "protocol": "TCP",
+    "source_cidr": "0.0.0.0/0",
+    "destination_cidr": "10.10.0.20/32",
+    "destination_port": "443",
+    "enabled": 1
+  }
+]
